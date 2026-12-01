@@ -19,3 +19,4 @@ namespace CementRotaryKilnCli.Domain
         public const double CALCINER_NOM_TEMP_C = 875.000000;
         public const double MAX_FREE_LIME_CAO_PCT = 1.800000;
         public const double MAX_SHELL_HOTSPOT_C = 365.000000;
+        public const double NOMINAL_CLINKER_TPH = 220.000000;
