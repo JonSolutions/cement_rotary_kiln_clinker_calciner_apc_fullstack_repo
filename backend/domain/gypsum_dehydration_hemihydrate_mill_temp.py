@@ -38,3 +38,11 @@ class GypsumDehydrationHemihydrateMillTempRegime(Enum):
 
 
 @dataclass(frozen=True)
+class GypsumDehydrationHemihydrateMillTempSampleFrame:
+    """Immutable telemetry and solver boundary frame."""
+    session_id: str
+    node_id: str
+    sequence_no: int
+    timestamp_sec: float
+    burning_zone_temp_c: float = 1448.0000
+    free_lime_fcao_pct: float = 1.1500
