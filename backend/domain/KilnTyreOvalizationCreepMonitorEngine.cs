@@ -24,3 +24,4 @@ namespace CementRotaryKilnCli.Domain
         public string NodeId { get; }
         public double DampingZeta { get; }
         public string Regime { get; private set; } = "NOMINAL_CLOSED_LOOP";
+        private readonly double[] _stateVector = new double[8];
