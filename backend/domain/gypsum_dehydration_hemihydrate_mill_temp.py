@@ -15,3 +15,7 @@ import statistics
 from dataclasses import dataclass, field
 from enum import Enum
 from typing import Any, Dict, List
+
+LOGGER = logging.getLogger('gypsum_dehydration_hemihydrate_mill_temp')
+SIGNING_KEY_ENV = os.environ.get("TELEMETRY_HMAC_REF", "local-dev-integrity-reference")
+
