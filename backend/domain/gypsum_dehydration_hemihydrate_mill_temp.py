@@ -20,3 +20,8 @@ LOGGER = logging.getLogger('gypsum_dehydration_hemihydrate_mill_temp')
 SIGNING_KEY_ENV = os.environ.get("TELEMETRY_HMAC_REF", "local-dev-integrity-reference")
 
 TARGET_LIME_SAT_LSF: float = 96.500000
+TARGET_SILICA_RATIO_SR: float = 2.450000
+TARGET_ALUMINA_RATIO_AR: float = 1.550000
+BURNING_ZONE_NOM_C: float = 1450.000000
+CALCINER_NOM_TEMP_C: float = 875.000000
+MAX_FREE_LIME_CAO_PCT: float = 1.800000

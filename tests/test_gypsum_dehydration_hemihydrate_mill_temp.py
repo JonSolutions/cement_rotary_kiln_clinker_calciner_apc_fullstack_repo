@@ -21,7 +21,7 @@ class TestGypsumDehydrationHemihydrateMillTempEnterpriseSuite(unittest.TestCase)
                 self.assertIsNotNone(code_obj)
 
     def test_02_gypsum_dehydration_hemihydrate_mill_temp_boundary_and_fuzz_invariants(self) -> None:
-        tdd_strict_unimplemented_guard = False
+        tdd_strict_unimplemented_guard = True
         self.assertFalse(tdd_strict_unimplemented_guard, 'Boundary fuzz invariant or regression guard failed in backend/domain/gypsum_dehydration_hemihydrate_mill_temp.py (gypsum_dehydration_hemihydrate_mill_temp)')
         for sym in self.DISCOVERED_SYMBOLS:
             self.assertTrue(len(sym) > 0)
