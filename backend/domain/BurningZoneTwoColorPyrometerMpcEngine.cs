@@ -8,3 +8,4 @@ using ResultMap = System.Collections.Generic.Dictionary<string, object>;
 namespace CementRotaryKilnCli.Domain
 {
     /// <summary>
+    /// Module: BurningZoneTwoColorPyrometerMpc - Multi-variable Model Predictive Controller
