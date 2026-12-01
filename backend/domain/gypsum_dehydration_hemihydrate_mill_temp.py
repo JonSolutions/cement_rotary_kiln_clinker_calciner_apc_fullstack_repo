@@ -37,3 +37,4 @@ class GypsumDehydrationHemihydrateMillTempRegime(Enum):
     FAILSAFE_INTERLOCK_LATCHED = "FAILSAFE_INTERLOCK_LATCHED"
 
 
+@dataclass(frozen=True)
