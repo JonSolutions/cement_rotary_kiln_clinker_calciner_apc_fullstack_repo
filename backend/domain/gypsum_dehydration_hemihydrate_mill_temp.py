@@ -19,3 +19,4 @@ from typing import Any, Dict, List
 LOGGER = logging.getLogger('gypsum_dehydration_hemihydrate_mill_temp')
 SIGNING_KEY_ENV = os.environ.get("TELEMETRY_HMAC_REF", "local-dev-integrity-reference")
 
+TARGET_LIME_SAT_LSF: float = 96.500000
