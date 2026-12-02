@@ -30,3 +30,13 @@ namespace CementRotaryKilnCli.Domain
         public long ProcessedFrames { get; private set; }
         public long TripLatchCount { get; private set; }
         private double _lastTimestampSec;
+
+        public RawMixXrfLsfSrArProportionerEngine(string nodeId, double dampingZeta = 0.72)
+        {
+            NodeId = nodeId;
+            DampingZeta = Math.Clamp(dampingZeta, 0.05, 2.50);
+            for (int i = 0; i < 8; i++)
+            {
+                _covarianceDiag[i] = 0.015 * (1.0 + 0.05 * i);
+            }
+        }
