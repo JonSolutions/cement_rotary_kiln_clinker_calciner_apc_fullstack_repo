@@ -35,3 +35,4 @@ namespace CementRotaryKilnCli.Domain
         {
             NodeId = nodeId;
             DampingZeta = Math.Clamp(dampingZeta, 0.05, 2.50);
+            for (int i = 0; i < 8; i++)
