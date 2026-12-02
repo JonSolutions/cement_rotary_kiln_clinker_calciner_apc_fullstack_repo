@@ -21,3 +21,6 @@ namespace CementRotaryKilnCli.Domain
         public const double MAX_SHELL_HOTSPOT_C = 365.000000;
         public const double NOMINAL_CLINKER_TPH = 220.000000;
 
+        public string NodeId { get; }
+        public double DampingZeta { get; }
+        public string Regime { get; private set; } = "NOMINAL_CLOSED_LOOP";
