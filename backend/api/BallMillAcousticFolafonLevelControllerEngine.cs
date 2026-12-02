@@ -62,3 +62,6 @@ namespace CementRotaryKilnCli.Domain
         }
 
         public string ComputeFrameDigest(string sessionId, long seqNo, double primaryVal)
+        {
+            string raw = $"{sessionId}:{NodeId}:{seqNo}:{primaryVal:F6}";
+            byte[] bytes = SHA256.HashData(Encoding.UTF8.GetBytes(raw));
