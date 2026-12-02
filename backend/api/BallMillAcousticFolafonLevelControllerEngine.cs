@@ -36,3 +36,11 @@ namespace CementRotaryKilnCli.Domain
             NodeId = nodeId;
             DampingZeta = Math.Clamp(dampingZeta, 0.05, 2.50);
             for (int i = 0; i < 8; i++)
+            {
+                _covarianceDiag[i] = 0.015 * (1.0 + 0.05 * i);
+            }
+        }
+
+        private static double GetMetric(FrameMap frame, string key, double fallback)
+        {
+            return frame != null && frame.TryGetValue(key, out double v) ? v : fallback;
