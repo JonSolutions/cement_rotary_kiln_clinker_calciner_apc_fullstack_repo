@@ -25,3 +25,6 @@ namespace CementRotaryKilnCli.Domain
         public double DampingZeta { get; }
         public string Regime { get; private set; } = "NOMINAL_CLOSED_LOOP";
         private readonly double[] _stateVector = new double[8];
+        private readonly double[] _covarianceDiag = new double[8];
+        private readonly List<double> _historyWindow = new List<double>(128);
+        public long ProcessedFrames { get; private set; }
