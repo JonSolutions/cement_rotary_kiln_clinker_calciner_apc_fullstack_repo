@@ -44,3 +44,4 @@ namespace CementRotaryKilnCli.Domain
         private static double GetMetric(FrameMap frame, string key, double fallback)
         {
             return frame != null && frame.TryGetValue(key, out double v) ? v : fallback;
+        }
