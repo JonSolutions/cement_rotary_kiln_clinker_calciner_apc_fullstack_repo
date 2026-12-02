@@ -61,3 +61,4 @@ namespace CementRotaryKilnCli.Domain
             };
         }
 
+        public string ComputeFrameDigest(string sessionId, long seqNo, double primaryVal)
