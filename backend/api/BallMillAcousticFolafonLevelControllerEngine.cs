@@ -59,3 +59,4 @@ namespace CementRotaryKilnCli.Domain
                 (GetMetric(frame, "cooler_recup_eff_pct", 74.5000) - 74.5000) / 86.0000,
                 (GetMetric(frame, "vrm_blaine_cm2_g", 3450.0000) - 3450.0000) / 4600.0000,
             };
+        }
