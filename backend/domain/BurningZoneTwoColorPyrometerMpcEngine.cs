@@ -30,3 +30,4 @@ namespace CementRotaryKilnCli.Domain
         public long ProcessedFrames { get; private set; }
         public long TripLatchCount { get; private set; }
         private double _lastTimestampSec;
+
