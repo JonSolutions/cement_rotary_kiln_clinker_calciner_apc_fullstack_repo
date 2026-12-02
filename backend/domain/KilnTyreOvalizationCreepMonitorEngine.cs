@@ -83,3 +83,4 @@ namespace CementRotaryKilnCli.Domain
             double measR = Math.Max(1e-5, GetMetric(frame, "covariance_trace", 0.0025));
             double gainSq = 0.0;
             double mahaAcc = 0.0;
+            for (int i = 0; i < 8; i++)
