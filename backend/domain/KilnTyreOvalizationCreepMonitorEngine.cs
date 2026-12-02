@@ -96,3 +96,13 @@ namespace CementRotaryKilnCli.Domain
                 double joseph = omk * omk * predP + kGain * kGain * measR;
                 _covarianceDiag[i] = Math.Max(1e-7, joseph);
                 gainSq += kGain * kGain;
+                mahaAcc += (innov * innov) / sCov;
+            }
+            double mahaDist = Math.Sqrt(Math.Max(0.0, mahaAcc));
+            double lyap = 0.0;
+            for (int i = 0; i < 8; i++)
+            {
+                lyap += 0.5 * _stateVector[i] * _stateVector[i];
+            }
+            _historyWindow.Add(lyap);
+            if (_historyWindow.Count > 128)
