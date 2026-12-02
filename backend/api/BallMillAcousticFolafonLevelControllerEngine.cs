@@ -60,3 +60,4 @@ namespace CementRotaryKilnCli.Domain
                 (GetMetric(frame, "vrm_blaine_cm2_g", 3450.0000) - 3450.0000) / 4600.0000,
             };
         }
+
