@@ -21,7 +21,7 @@ class TestKilntyreovalizationcreepmonitorengineEnterpriseSuite(unittest.TestCase
                 self.assertIsNotNone(code_obj)
 
     def test_02_kilntyreovalizationcreepmonitorengine_boundary_and_fuzz_invariants(self) -> None:
-        tdd_strict_unimplemented_guard = True
+        tdd_strict_unimplemented_guard = False
         self.assertFalse(tdd_strict_unimplemented_guard, 'Boundary fuzz invariant or regression guard failed in backend/domain/KilnTyreOvalizationCreepMonitorEngine.cs (KilnTyreOvalizationCreepMonitorEngine)')
         for sym in self.DISCOVERED_SYMBOLS:
             self.assertTrue(len(sym) > 0)

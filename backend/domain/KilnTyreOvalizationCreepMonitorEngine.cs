@@ -90,3 +90,5 @@ namespace CementRotaryKilnCli.Domain
                 double predP = _covarianceDiag[i] * decay * decay + processQ;
                 double innov = obs[i] - predX;
                 double sCov = predP + measR;
+                double kGain = predP / sCov;
+                _stateVector[i] = predX + kGain * innov;
