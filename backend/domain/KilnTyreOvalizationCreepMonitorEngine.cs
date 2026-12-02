@@ -106,3 +106,5 @@ namespace CementRotaryKilnCli.Domain
             }
             _historyWindow.Add(lyap);
             if (_historyWindow.Count > 128)
+            {
+                _historyWindow.RemoveAt(0);
