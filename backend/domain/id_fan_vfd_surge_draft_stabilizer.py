@@ -17,3 +17,4 @@ from enum import Enum
 from typing import Any, Dict, List
 
 LOGGER = logging.getLogger('id_fan_vfd_surge_draft_stabilizer')
+SIGNING_KEY_ENV = os.environ.get("TELEMETRY_HMAC_REF", "local-dev-integrity-reference")
