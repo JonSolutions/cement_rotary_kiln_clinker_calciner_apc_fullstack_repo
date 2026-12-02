@@ -70,3 +70,15 @@ namespace CementRotaryKilnCli.Domain
             {
                 sb.Append(b.ToString("x2"));
             }
+            return sb.ToString();
+        }
+
+        public ResultMap StepKalmanFilter(FrameMap frame, long seqNo)
+        {
+            double ts = GetMetric(frame, "timestamp_sec", 1700000000.0 + seqNo * 0.02);
+            double dt = Math.Clamp(ts - _lastTimestampSec, 1e-4, 10.0);
+            _lastTimestampSec = ts;
+            double[] obs = ProjectNormalizedVector(frame);
+            double processQ = 0.00045 * dt;
+            double measR = Math.Max(1e-5, GetMetric(frame, "covariance_trace", 0.0025));
+            double gainSq = 0.0;
