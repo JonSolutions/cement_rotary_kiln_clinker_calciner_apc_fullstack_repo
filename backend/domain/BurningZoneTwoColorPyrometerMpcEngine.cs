@@ -9,3 +9,7 @@ namespace CementRotaryKilnCli.Domain
 {
     /// <summary>
     /// Module: BurningZoneTwoColorPyrometerMpc - Multi-variable Model Predictive Controller
+    /// </summary>
+    public sealed class BurningZoneTwoColorPyrometerMpcEngine
+    {
+        public const double TARGET_LIME_SAT_LSF = 96.500000;
