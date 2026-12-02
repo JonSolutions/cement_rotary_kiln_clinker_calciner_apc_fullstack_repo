@@ -44,3 +44,18 @@ namespace CementRotaryKilnCli.Domain
         private static double GetMetric(FrameMap frame, string key, double fallback)
         {
             return frame != null && frame.TryGetValue(key, out double v) ? v : fallback;
+        }
+
+        public double[] ProjectNormalizedVector(FrameMap frame)
+        {
+            return new double[]
+            {
+                (GetMetric(frame, "burning_zone_temp_c", 1448.0000) - 1448.0000) / 1525.0000,
+                (GetMetric(frame, "free_lime_fcao_pct", 1.1500) - 1.1500) / 2.4000,
+                (GetMetric(frame, "alite_c3s_phase_pct", 63.8000) - 63.8000) / 72.0000,
+                (GetMetric(frame, "kiln_drive_torque_knm", 845.0000) - 845.0000) / 1200.0000,
+                (GetMetric(frame, "calciner_exit_co_ppm", 320.0000) - 320.0000) / 1800.0000,
+                (GetMetric(frame, "shell_max_temp_c", 295.0000) - 295.0000) / 385.0000,
+                (GetMetric(frame, "cooler_recup_eff_pct", 74.5000) - 74.5000) / 86.0000,
+                (GetMetric(frame, "vrm_blaine_cm2_g", 3450.0000) - 3450.0000) / 4600.0000,
+            };
