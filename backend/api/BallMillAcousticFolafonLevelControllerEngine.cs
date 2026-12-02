@@ -66,3 +66,4 @@ namespace CementRotaryKilnCli.Domain
             string raw = $"{sessionId}:{NodeId}:{seqNo}:{primaryVal:F6}";
             byte[] bytes = SHA256.HashData(Encoding.UTF8.GetBytes(raw));
             var sb = new StringBuilder(64);
+            foreach (byte b in bytes)
