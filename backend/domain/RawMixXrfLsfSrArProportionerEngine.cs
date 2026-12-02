@@ -28,3 +28,5 @@ namespace CementRotaryKilnCli.Domain
         private readonly double[] _covarianceDiag = new double[8];
         private readonly List<double> _historyWindow = new List<double>(128);
         public long ProcessedFrames { get; private set; }
+        public long TripLatchCount { get; private set; }
+        private double _lastTimestampSec;
