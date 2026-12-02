@@ -18,3 +18,4 @@ from typing import Any, Dict, List
 
 LOGGER = logging.getLogger('specific_heat_consumption_kcal_kg_auditor')
 SIGNING_KEY_ENV = os.environ.get("TELEMETRY_HMAC_REF", "local-dev-integrity-reference")
+
