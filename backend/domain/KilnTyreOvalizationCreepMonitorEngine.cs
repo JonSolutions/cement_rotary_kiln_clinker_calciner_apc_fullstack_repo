@@ -92,3 +92,7 @@ namespace CementRotaryKilnCli.Domain
                 double sCov = predP + measR;
                 double kGain = predP / sCov;
                 _stateVector[i] = predX + kGain * innov;
+                double omk = 1.0 - kGain;
+                double joseph = omk * omk * predP + kGain * kGain * measR;
+                _covarianceDiag[i] = Math.Max(1e-7, joseph);
+                gainSq += kGain * kGain;
