@@ -29,3 +29,4 @@ namespace CementRotaryKilnCli.Domain
         private readonly List<double> _historyWindow = new List<double>(128);
         public long ProcessedFrames { get; private set; }
         public long TripLatchCount { get; private set; }
+        private double _lastTimestampSec;
