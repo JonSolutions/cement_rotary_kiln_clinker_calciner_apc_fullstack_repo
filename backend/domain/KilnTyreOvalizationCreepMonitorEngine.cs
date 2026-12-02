@@ -46,3 +46,6 @@ namespace CementRotaryKilnCli.Domain
             return frame != null && frame.TryGetValue(key, out double v) ? v : fallback;
         }
 
+        public double[] ProjectNormalizedVector(FrameMap frame)
+        {
+            return new double[]
