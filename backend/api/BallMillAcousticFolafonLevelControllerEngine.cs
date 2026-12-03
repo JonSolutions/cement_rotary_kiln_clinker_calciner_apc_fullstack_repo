@@ -74,3 +74,8 @@ namespace CementRotaryKilnCli.Domain
         }
 
         public ResultMap StepKalmanFilter(FrameMap frame, long seqNo)
+        {
+            double ts = GetMetric(frame, "timestamp_sec", 1700000000.0 + seqNo * 0.02);
+            double dt = Math.Clamp(ts - _lastTimestampSec, 1e-4, 10.0);
+            _lastTimestampSec = ts;
+            double[] obs = ProjectNormalizedVector(frame);
