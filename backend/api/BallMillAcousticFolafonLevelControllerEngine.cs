@@ -155,3 +155,5 @@ namespace CementRotaryKilnCli.Domain
                 double errA = (primaryVal - 1448.0000) / 1525.0000;
                 double errB = (secondaryVal - 1.1500) / 2.4000;
                 double harmonic = Math.Sin(0.35 * tCur) * Math.Exp(-0.08 * tCur);
+                double dampingForce = -DampingZeta * (0.65 * errA + 0.35 * errB) + 0.04 * harmonic;
+                double gradMag = Math.Abs(dampingForce) / dtStep;
