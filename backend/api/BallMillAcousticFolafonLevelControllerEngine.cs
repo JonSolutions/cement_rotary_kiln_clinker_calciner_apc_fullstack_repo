@@ -79,3 +79,4 @@ namespace CementRotaryKilnCli.Domain
             double dt = Math.Clamp(ts - _lastTimestampSec, 1e-4, 10.0);
             _lastTimestampSec = ts;
             double[] obs = ProjectNormalizedVector(frame);
+            double processQ = 0.00045 * dt;
