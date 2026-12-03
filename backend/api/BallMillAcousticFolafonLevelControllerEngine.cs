@@ -119,3 +119,4 @@ namespace CementRotaryKilnCli.Domain
                 TripLatchCount++;
                 Regime = "FAILSAFE_INTERLOCK_LATCHED";
             }
+            else if (mahaDist > 2.65)
