@@ -186,3 +186,4 @@ namespace CementRotaryKilnCli.Domain
             int steps = Math.Clamp((int)(hSec * 2.0), 4, 32);
             double dtStep = hSec / steps;
             double primaryVal = GetMetric(frame, "free_lime_fcao_pct", 1.1500);
+            double secondaryVal = GetMetric(frame, "alite_c3s_phase_pct", 63.8000);
