@@ -73,3 +73,4 @@ namespace CementRotaryKilnCli.Domain
             return sb.ToString();
         }
 
+        public ResultMap StepKalmanFilter(FrameMap frame, long seqNo)
