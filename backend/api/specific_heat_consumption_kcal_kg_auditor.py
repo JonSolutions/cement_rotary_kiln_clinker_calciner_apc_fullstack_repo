@@ -30,3 +30,4 @@ NOMINAL_CLINKER_TPH: float = 220.000000
 
 class SpecificHeatConsumptionKcalKgAuditorRegime(Enum):
     """Operational state machine regime for deterministic domain solver."""
+    INITIALIZING_CALIBRATION = "INITIALIZING_CALIBRATION"
