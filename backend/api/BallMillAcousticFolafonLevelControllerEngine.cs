@@ -170,3 +170,18 @@ namespace CementRotaryKilnCli.Domain
                     ["controlAction"] = dampingForce,
                 });
             }
+            double stabilityMargin = 1.0 / (1.0 + integralCost + 0.1 * peakGradient);
+            return new ResultMap
+            {
+                ["coupledSubsystem"] = "tertiary_air_duct_damper_draft_splitter",
+                ["integralCost"] = integralCost,
+                ["peakGradient"] = peakGradient,
+                ["stabilityMargin"] = stabilityMargin,
+                ["trajectory"] = trajectory,
+            };
+        }
+
+        public ResultMap SolveFalseAirInleakageOxygenMassB(FrameMap frame, double hSec = 12.0)
+        {
+            int steps = Math.Clamp((int)(hSec * 2.0), 4, 32);
+            double dtStep = hSec / steps;
