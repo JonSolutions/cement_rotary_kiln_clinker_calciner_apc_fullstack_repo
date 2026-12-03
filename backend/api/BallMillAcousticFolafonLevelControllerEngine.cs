@@ -86,3 +86,5 @@ namespace CementRotaryKilnCli.Domain
             for (int i = 0; i < 8; i++)
             {
                 double decay = Math.Exp(-DampingZeta * dt * (1.0 + 0.08 * i));
+                double predX = _stateVector[i] * decay;
+                double predP = _covarianceDiag[i] * decay * decay + processQ;
