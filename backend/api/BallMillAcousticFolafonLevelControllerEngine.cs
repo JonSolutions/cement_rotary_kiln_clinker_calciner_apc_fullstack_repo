@@ -123,3 +123,9 @@ namespace CementRotaryKilnCli.Domain
             {
                 Regime = "HIGH_GRADIENT_DAMPING";
             }
+            else
+            {
+                Regime = "NOMINAL_CLOSED_LOOP";
+            }
+            double pVal = GetMetric(frame, "burning_zone_temp_c", 1448.0000);
+            return new ResultMap
