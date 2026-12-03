@@ -89,3 +89,24 @@ namespace CementRotaryKilnCli.Domain
                 double predX = _stateVector[i] * decay;
                 double predP = _covarianceDiag[i] * decay * decay + processQ;
                 double innov = obs[i] - predX;
+                double sCov = predP + measR;
+                double kGain = predP / sCov;
+                _stateVector[i] = predX + kGain * innov;
+                double omk = 1.0 - kGain;
+                double joseph = omk * omk * predP + kGain * kGain * measR;
+                _covarianceDiag[i] = Math.Max(1e-7, joseph);
+                gainSq += kGain * kGain;
+                mahaAcc += (innov * innov) / sCov;
+            }
+            double mahaDist = Math.Sqrt(Math.Max(0.0, mahaAcc));
+            double lyap = 0.0;
+            for (int i = 0; i < 8; i++)
+            {
+                lyap += 0.5 * _stateVector[i] * _stateVector[i];
+            }
+            _historyWindow.Add(lyap);
+            if (_historyWindow.Count > 128)
+            {
+                _historyWindow.RemoveAt(0);
+            }
+            ProcessedFrames++;
