@@ -139,3 +139,5 @@ namespace CementRotaryKilnCli.Domain
                 ["frameDigest"] = ComputeFrameDigest("SESSION-CS", seqNo, pVal),
             };
         }
+
+        public ResultMap SolveTertiaryAirDuctDamperDraftSp(FrameMap frame, double hSec = 12.0)
