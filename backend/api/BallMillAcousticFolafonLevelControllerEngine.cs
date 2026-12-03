@@ -110,3 +110,4 @@ namespace CementRotaryKilnCli.Domain
                 _historyWindow.RemoveAt(0);
             }
             ProcessedFrames++;
+            var codes = new List<string>();
