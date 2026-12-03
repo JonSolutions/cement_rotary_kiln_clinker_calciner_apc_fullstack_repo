@@ -138,3 +138,4 @@ namespace CementRotaryKilnCli.Domain
                 ["violationCodes"] = codes,
                 ["frameDigest"] = ComputeFrameDigest("SESSION-CS", seqNo, pVal),
             };
+        }
