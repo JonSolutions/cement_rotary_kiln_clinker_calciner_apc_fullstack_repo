@@ -188,3 +188,8 @@ namespace CementRotaryKilnCli.Domain
             double primaryVal = GetMetric(frame, "free_lime_fcao_pct", 1.1500);
             double secondaryVal = GetMetric(frame, "alite_c3s_phase_pct", 63.8000);
             double integralCost = 0.0;
+            double peakGradient = 0.0;
+            var trajectory = new List<FrameMap>(steps);
+            for (int stepNo = 0; stepNo < steps; stepNo++)
+            {
+                double tCur = (stepNo + 1) * dtStep;
