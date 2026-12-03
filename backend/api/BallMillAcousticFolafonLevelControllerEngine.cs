@@ -148,3 +148,10 @@ namespace CementRotaryKilnCli.Domain
             double secondaryVal = GetMetric(frame, "free_lime_fcao_pct", 1.1500);
             double integralCost = 0.0;
             double peakGradient = 0.0;
+            var trajectory = new List<FrameMap>(steps);
+            for (int stepNo = 0; stepNo < steps; stepNo++)
+            {
+                double tCur = (stepNo + 1) * dtStep;
+                double errA = (primaryVal - 1448.0000) / 1525.0000;
+                double errB = (secondaryVal - 1.1500) / 2.4000;
+                double harmonic = Math.Sin(0.35 * tCur) * Math.Exp(-0.08 * tCur);
