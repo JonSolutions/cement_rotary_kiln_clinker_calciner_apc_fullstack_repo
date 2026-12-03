@@ -23,3 +23,10 @@ TARGET_LIME_SAT_LSF: float = 96.500000
 TARGET_SILICA_RATIO_SR: float = 2.450000
 TARGET_ALUMINA_RATIO_AR: float = 1.550000
 BURNING_ZONE_NOM_C: float = 1450.000000
+CALCINER_NOM_TEMP_C: float = 875.000000
+MAX_FREE_LIME_CAO_PCT: float = 1.800000
+MAX_SHELL_HOTSPOT_C: float = 365.000000
+NOMINAL_CLINKER_TPH: float = 220.000000
+
+class SpecificHeatConsumptionKcalKgAuditorRegime(Enum):
+    """Operational state machine regime for deterministic domain solver."""
