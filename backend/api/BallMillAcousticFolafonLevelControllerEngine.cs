@@ -81,3 +81,8 @@ namespace CementRotaryKilnCli.Domain
             double[] obs = ProjectNormalizedVector(frame);
             double processQ = 0.00045 * dt;
             double measR = Math.Max(1e-5, GetMetric(frame, "covariance_trace", 0.0025));
+            double gainSq = 0.0;
+            double mahaAcc = 0.0;
+            for (int i = 0; i < 8; i++)
+            {
+                double decay = Math.Exp(-DampingZeta * dt * (1.0 + 0.08 * i));
