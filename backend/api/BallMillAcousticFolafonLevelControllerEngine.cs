@@ -143,3 +143,7 @@ namespace CementRotaryKilnCli.Domain
         public ResultMap SolveTertiaryAirDuctDamperDraftSp(FrameMap frame, double hSec = 12.0)
         {
             int steps = Math.Clamp((int)(hSec * 2.0), 4, 32);
+            double dtStep = hSec / steps;
+            double primaryVal = GetMetric(frame, "burning_zone_temp_c", 1448.0000);
+            double secondaryVal = GetMetric(frame, "free_lime_fcao_pct", 1.1500);
+            double integralCost = 0.0;
