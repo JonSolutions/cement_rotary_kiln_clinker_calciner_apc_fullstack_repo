@@ -18,3 +18,6 @@ from typing import Any, Dict, List
 
 LOGGER = logging.getLogger('rozin_rammler_psd_slope_strength_predictor')
 SIGNING_KEY_ENV = os.environ.get("TELEMETRY_HMAC_REF", "local-dev-integrity-reference")
+
+TARGET_LIME_SAT_LSF: float = 96.500000
+TARGET_SILICA_RATIO_SR: float = 2.450000
