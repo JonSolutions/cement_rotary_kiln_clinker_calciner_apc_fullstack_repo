@@ -18,3 +18,12 @@ namespace CementRotaryKilnCli.Domain
         public const double BURNING_ZONE_NOM_C = 1450.000000;
         public const double CALCINER_NOM_TEMP_C = 875.000000;
         public const double MAX_FREE_LIME_CAO_PCT = 1.800000;
+        public const double MAX_SHELL_HOTSPOT_C = 365.000000;
+        public const double NOMINAL_CLINKER_TPH = 220.000000;
+
+        public string NodeId { get; }
+        public double DampingZeta { get; }
+        public string Regime { get; private set; } = "NOMINAL_CLOSED_LOOP";
+        private readonly double[] _stateVector = new double[8];
+        private readonly double[] _covarianceDiag = new double[8];
+        private readonly List<double> _historyWindow = new List<double>(128);
