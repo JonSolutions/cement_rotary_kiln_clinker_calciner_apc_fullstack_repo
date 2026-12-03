@@ -129,3 +129,12 @@ namespace CementRotaryKilnCli.Domain
             }
             double pVal = GetMetric(frame, "burning_zone_temp_c", 1448.0000);
             return new ResultMap
+            {
+                ["regime"] = Regime,
+                ["lyapunovEnergy"] = lyap,
+                ["mahalanobisDistance"] = mahaDist,
+                ["kalmanGainNorm"] = Math.Sqrt(gainSq),
+                ["interlockTriggered"] = interlock,
+                ["violationCodes"] = codes,
+                ["frameDigest"] = ComputeFrameDigest("SESSION-CS", seqNo, pVal),
+            };
