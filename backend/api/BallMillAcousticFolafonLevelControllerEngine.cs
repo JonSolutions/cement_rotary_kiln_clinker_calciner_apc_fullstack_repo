@@ -117,3 +117,4 @@ namespace CementRotaryKilnCli.Domain
             if (interlock)
             {
                 TripLatchCount++;
+                Regime = "FAILSAFE_INTERLOCK_LATCHED";
