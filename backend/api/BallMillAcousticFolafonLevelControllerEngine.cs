@@ -147,3 +147,4 @@ namespace CementRotaryKilnCli.Domain
             double primaryVal = GetMetric(frame, "burning_zone_temp_c", 1448.0000);
             double secondaryVal = GetMetric(frame, "free_lime_fcao_pct", 1.1500);
             double integralCost = 0.0;
+            double peakGradient = 0.0;
