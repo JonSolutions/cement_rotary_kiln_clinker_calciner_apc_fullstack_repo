@@ -36,3 +36,11 @@ class SpecificHeatConsumptionKcalKgAuditorRegime(Enum):
     DEGRADED_COVARIANCE_HOLD = "DEGRADED_COVARIANCE_HOLD"
     FAILSAFE_INTERLOCK_LATCHED = "FAILSAFE_INTERLOCK_LATCHED"
 
+
+@dataclass(frozen=True)
+class SpecificHeatConsumptionKcalKgAuditorSampleFrame:
+    """Immutable telemetry and solver boundary frame."""
+    session_id: str
+    node_id: str
+    sequence_no: int
+    timestamp_sec: float
