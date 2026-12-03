@@ -46,3 +46,4 @@ class SpecificHeatConsumptionKcalKgAuditorSampleFrame:
     timestamp_sec: float
     burning_zone_temp_c: float = 1448.0000
     free_lime_fcao_pct: float = 1.1500
+    alite_c3s_phase_pct: float = 63.8000
