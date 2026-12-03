@@ -120,3 +120,6 @@ namespace CementRotaryKilnCli.Domain
                 Regime = "FAILSAFE_INTERLOCK_LATCHED";
             }
             else if (mahaDist > 2.65)
+            {
+                Regime = "HIGH_GRADIENT_DAMPING";
+            }
