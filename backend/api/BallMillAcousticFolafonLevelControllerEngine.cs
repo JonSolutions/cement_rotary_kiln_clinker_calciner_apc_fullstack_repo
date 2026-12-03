@@ -72,3 +72,4 @@ namespace CementRotaryKilnCli.Domain
             }
             return sb.ToString();
         }
+
