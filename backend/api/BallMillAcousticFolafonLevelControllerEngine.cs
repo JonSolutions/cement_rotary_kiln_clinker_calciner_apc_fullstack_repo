@@ -111,3 +111,9 @@ namespace CementRotaryKilnCli.Domain
             }
             ProcessedFrames++;
             var codes = new List<string>();
+            if (mahaDist > 4.25) codes.Add("MAHALANOBIS_INNOVATION_GATE_EXCEEDED");
+            if (lyap > 3.80) codes.Add("LYAPUNOV_ENERGY_DIVERGENCE_DETECTED");
+            bool interlock = codes.Count > 0;
+            if (interlock)
+            {
+                TripLatchCount++;
