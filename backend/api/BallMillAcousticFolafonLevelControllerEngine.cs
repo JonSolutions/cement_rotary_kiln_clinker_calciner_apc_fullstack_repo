@@ -141,3 +141,5 @@ namespace CementRotaryKilnCli.Domain
         }
 
         public ResultMap SolveTertiaryAirDuctDamperDraftSp(FrameMap frame, double hSec = 12.0)
+        {
+            int steps = Math.Clamp((int)(hSec * 2.0), 4, 32);
