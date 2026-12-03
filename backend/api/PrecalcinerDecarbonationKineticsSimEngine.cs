@@ -14,3 +14,4 @@ namespace CementRotaryKilnCli.Domain
     {
         public const double TARGET_LIME_SAT_LSF = 96.500000;
         public const double TARGET_SILICA_RATIO_SR = 2.450000;
+        public const double TARGET_ALUMINA_RATIO_AR = 1.550000;
