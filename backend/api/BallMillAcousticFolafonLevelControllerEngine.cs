@@ -193,3 +193,4 @@ namespace CementRotaryKilnCli.Domain
             for (int stepNo = 0; stepNo < steps; stepNo++)
             {
                 double tCur = (stepNo + 1) * dtStep;
+                double errA = (primaryVal - 1.1500) / 2.4000;
