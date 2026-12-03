@@ -80,3 +80,4 @@ namespace CementRotaryKilnCli.Domain
             _lastTimestampSec = ts;
             double[] obs = ProjectNormalizedVector(frame);
             double processQ = 0.00045 * dt;
+            double measR = Math.Max(1e-5, GetMetric(frame, "covariance_trace", 0.0025));
