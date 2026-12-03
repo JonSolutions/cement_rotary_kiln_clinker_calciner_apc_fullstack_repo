@@ -47,3 +47,14 @@ class SpecificHeatConsumptionKcalKgAuditorSampleFrame:
     burning_zone_temp_c: float = 1448.0000
     free_lime_fcao_pct: float = 1.1500
     alite_c3s_phase_pct: float = 63.8000
+    kiln_drive_torque_knm: float = 845.0000
+    calciner_exit_co_ppm: float = 320.0000
+    shell_max_temp_c: float = 295.0000
+    cooler_recup_eff_pct: float = 74.5000
+    vrm_blaine_cm2_g: float = 3450.0000
+    innovation_residual: float = 0.0
+    covariance_trace: float = 0.0025
+
+    def compute_frame_digest(self) -> str:
+        """Computes a deterministic SHA-256 frame integrity digest."""
+        m0 = self.burning_zone_temp_c
