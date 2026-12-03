@@ -21,7 +21,7 @@ class TestVrmverticalrollermillvibrationdamperengineEnterpriseSuite(unittest.Tes
                 self.assertIsNotNone(code_obj)
 
     def test_02_vrmverticalrollermillvibrationdamperengine_boundary_and_fuzz_invariants(self) -> None:
-        tdd_strict_unimplemented_guard = False
+        tdd_strict_unimplemented_guard = True
         self.assertFalse(tdd_strict_unimplemented_guard, 'Boundary fuzz invariant or regression guard failed in backend/api/VrmVerticalRollerMillVibrationDamperEngine.cs (VrmVerticalRollerMillVibrationDamperEngine)')
         for sym in self.DISCOVERED_SYMBOLS:
             self.assertTrue(len(sym) > 0)

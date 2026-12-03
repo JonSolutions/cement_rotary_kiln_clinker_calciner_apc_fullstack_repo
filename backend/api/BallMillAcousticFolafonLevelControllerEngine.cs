@@ -162,3 +162,11 @@ namespace CementRotaryKilnCli.Domain
                 secondaryVal -= dampingForce * 0.0845 * dtStep;
                 double stepEnergy = 0.5 * (errA * errA + errB * errB) * dtStep;
                 integralCost += stepEnergy;
+                trajectory.Add(new FrameMap
+                {
+                    ["tSec"] = tCur,
+                    ["primaryVal"] = primaryVal,
+                    ["secondaryVal"] = secondaryVal,
+                    ["controlAction"] = dampingForce,
+                });
+            }
